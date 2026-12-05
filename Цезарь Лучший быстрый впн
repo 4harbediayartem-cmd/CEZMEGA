@@ -3,7 +3,7 @@
 #subscription-userinfo: upload=0; download=997767865; total=0; expire=4102444800
 #profile-update-interval: 2
 #announce:каждый день обновления,нашему проекту 3 месяца 🌀
-vless://b657eb3a-4e0f-41e2-9b97-e82652fde245@folio.basterdym.asia:443?encryption=none&security=tls&sni=folio.basterdym.asia&alpn=h2&fp=firefox&type=xhttp&host=folio.basterdym.asia&path=/api/preview/&mode=packet-up&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2210-20%22%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D#🇪🇺Авто 🌇
+vless://13529518-eb2d-4d23-831f-bd2cfa21639e@152.234.226.27:19017?encryption=none&security=reality&sni=urchin.com&fp=firefox&pbk=rSVG2hw-zarzVGh-7VS1Xk0oF-zZAnSlXZH6wTtUfBU&sid=2c&type=grpc&mode=gun&authority=&serviceName=grpc_common2#🇪🇺авто💎
 hysteria2://2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a@152.89.168.51:40000?security=tls&fm=%7B%7D&sni=genshin-v4-italy.damaoooo.com#🇷🇺AI🎁
 vless://b657eb3a-4e0f-41e2-9b97-e82652fde245@brookhaven.moltex.click:443?encryption=none&security=tls&sni=brookhaven.moltex.click&alpn=h2&fp=firefox&type=grpc&serviceName=glush.wifi.v1&authority=brookhaven.moltex.click&mode=gun&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2210-20%22%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D#🇩🇪 Германия 
 vless://a8dda04a-7529-4ce0-b6e3-ab1b3f15bd7f@94.183.167.232:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=pl.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&spx=%2F&type=tcp&headerType=none#🇷🇺Россия 
