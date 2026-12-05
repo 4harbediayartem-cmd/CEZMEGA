@@ -3,10 +3,10 @@
 #subscription-userinfo: upload=0; download=997767865; total=0; expire=4102444800
 #profile-update-interval: 2
 #announce:каждый день обновления,нашему проекту 3 месяца 🌀
-vless://83faeb7e-4a65-4c0d-89f3-f819957af9fc@50.7.154.86:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=api.mediasvyaz.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&type=tcp&headerType=none#🇪🇺Автоподбор 
+vless://581eb7a7-dcc1-416b-97ff-6a273d38c0b6@nl-next.mediastvor.cc:443?encryption=none&security=tls&sni=nl-next.mediastvor.cc&fp=firefox&alpn=h2&type=grpc&serviceName=3e99d50d5740985d#🇪🇺Автоподбор [50 Мбит] 
 vless://b2007e6b-9cc6-409d-8f54-76c23e4e1a57@143.246.200.104:443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=fi3.yndx-game.com&alpn=h2%2C%20http%2F1.1&fp=firefox&type=tcp&headerType=none#🇷🇺Россия 
-vless://581eb7a7-dcc1-416b-97ff-6a273d38c0b6@nl-next.mediastvor.cc:443?encryption=none&security=tls&sni=nl-next.mediastvor.cc&fp=firefox&alpn=h2&type=grpc&serviceName=3e99d50d5740985d#🇳🇱 Нидерланды [50 Мбит]
-vless://581eb7a7-dcc1-416b-97ff-6a273d38c0b6@ads2.yandex-dev.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ads2.yandex-dev.online&fp=firefox&pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0&sid=122218f4c1f172e4&type=tcp#🇩🇪Германия 
+vless://581eb7a7-dcc1-416b-97ff-6a273d38c0b6@ads2.yandex-dev.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ads2.yandex-dev.online&fp=firefox&pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0&sid=122218f4c1f172e4&type=tcp#🇳🇱 Нидерланды [50 Мбит]
+vless://4a292e08-0b34-4c0c-8452-9f18b93563e7@folio.basterdym.asia:443?encryption=none&security=tls&sni=folio.basterdym.asia&fp=firefox&alpn=h2&type=xhttp&path=%2Fapi%2Fpreview%2F&host=folio.basterdym.asia&mode=packet-up#🇩🇪Германия[50 Мбит]
 vless://c996ba3b-9426-41b5-a912-79e51d324779@2.26.178.241:6443?encryption=none&security=reality&sni=gr.federal-usa.com&fp=edge&pbk=J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs&sid=6b2f4e6ac9b1d2f0&type=xhttp&mode=auto&host=gr.federal-usa.com&path=%2F067d0a4b4e242e01cf58828e#🇮🇹Италия 
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@193.233.112.223:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#🇵🇱Польша 
 vless://581eb7a7-dcc1-416b-97ff-6a273d38c0b6@nl-next.mediastvor.cc:443?encryption=none&security=tls&sni=nl-next.mediastvor.cc&alpn=h2&fp=firefox&type=grpc&serviceName=3e99d50d5740985d&authority=nl-next.mediastvor.cc&mode=gun&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D#🇬🇪Грузия 
